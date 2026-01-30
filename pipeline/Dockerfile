@@ -17,4 +17,3 @@ COPY pipeline.py pyproject.toml .python-version uv.lock ./
 RUN uv sync --locked
 
 #EXECUTE PYTHON FILE
-ENTRYPOINT ["python","pipeline.py" ]
